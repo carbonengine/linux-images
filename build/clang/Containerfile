@@ -32,8 +32,31 @@ RUN apt-get update && apt-get install --no-install-recommends -yq \
     libtool \
     libltdl-dev \
     doxygen \
-    # graphviz required by doxygen
+    # graphviz required by doxygen \
     graphviz \
+    # required by qtbase's xcb platform plugin (vcpkg uses the system X11/XCB libraries) \
+    libx11-xcb-dev \
+    libxcb1-dev \
+    libxcb-cursor-dev \
+    libxcb-icccm4-dev \
+    libxcb-image0-dev \
+    libxcb-keysyms1-dev \
+    libxcb-randr0-dev \
+    libxcb-render0-dev \
+    libxcb-render-util0-dev \
+    libxcb-shape0-dev \
+    libxcb-shm0-dev \
+    libxcb-sync-dev \
+    libxcb-util-dev \
+    libxcb-xfixes0-dev \
+    libxcb-xinput-dev \
+    libxcb-xkb-dev \
+    libxkbcommon-dev \
+    libxkbcommon-x11-dev \
+    libxrender-dev \
+    libxi-dev \
+    libglu1-mesa-dev \
+    libegl1-mesa-dev \
     # Clean up \
     && apt-get autoremove -y \
     && apt-get clean -y \
